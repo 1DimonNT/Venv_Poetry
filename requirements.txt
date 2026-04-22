@@ -1,0 +1,9 @@
+pytest==9.0.3
+selene==2.0.0rc9
+selenium==4.39.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+pydantic-core==2.14.1
+python-dotenv==1.2.2
+allure-pytest==2.15.3
+typing-extensions==4.8.0

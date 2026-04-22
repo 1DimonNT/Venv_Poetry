@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "qa-guru-homework"
+version = "0.1.0"
+description = "QA.GURU homework project"
+authors = ["Dimon <dimon@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12,<4.0.0"
+pytest = "^9.0.0"
+selene = "2.0.0rc9"
+selenium = "4.39.0"
+pydantic = "^2.5.0"
+pydantic-settings = "^2.1.0"
+python-dotenv = "^1.0.0"
+allure-pytest = "^2.13.0"
+
+[tool.poetry.group.dev.dependencies]
+pylint = "^3.0.0"
+black = "^24.0.0"
+isort = "^5.13.0"
+flake8 = "^7.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
